@@ -1,0 +1,9 @@
+[project]
+name = "resume-jd-matcher"
+version = "1.0.0"
+description = "Offline ATS-style resume vs job-description matcher"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

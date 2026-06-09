@@ -1,0 +1,5 @@
+Senior Full-Stack Engineer with 7 years building cloud-native SaaS platforms.
+Strong with TypeScript, JavaScript, Node.js and React on AWS. Designed REST and
+GraphQL APIs, led microservices refactors, and owned CI/CD pipelines with Docker.
+Databases: PostgreSQL, MySQL, MongoDB, Elasticsearch. Comfortable with Python for
+tooling and automation.
